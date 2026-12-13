@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birgunj Metropolitan City Logo</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#eef2f6;
+font-family:Arial,sans-serif;
+text-align:center;
+padding:25px 10px;
+}
+h2{color:#12365b}
+.logo{width:100%;max-width:650px}
+button{
+background:#12365b;color:white;
+border:0;padding:14px 25px;
+border-radius:8px;font-size:16px;
+margin:15px;cursor:pointer
+}
+</style>
+</head>
+<body>
+
+<h2>वीरगंज महानगरपालिका</h2>
+<p>आधिकारिक लोगो अवधारणा</p>
+
+<svg id="logo" class="logo"
+viewBox="0 0 600 650"
+xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+<linearGradient id="sky" x2="0" y2="1">
+<stop stop-color="#b6e7ff"/>
+<stop offset="1" stop-color="#ffffff"/>
+</linearGradient>
+<linearGradient id="gold" x2="0" y2="1">
+<stop stop-color="#ffdc73"/>
+<stop offset="1" stop-color="#c18a20"/>
+</linearGradient>
+</defs>
+
+<!-- Outer emblem -->
+<circle cx="300" cy="300" r="282"
+fill="#12365b"/>
+<circle cx="300" cy="300" r="267"
+fill="white"/>
+<circle cx="300" cy="300" r="253"
+fill="none" stroke="#d5a52c" stroke-width="4"/>
+
+<!-- Header -->
+<text x="300" y="70" text-anchor="middle"
+font-size="29" font-weight="bold"
+fill="#12365b">वीरगंज महानगरपालिका</text>
+
+<text x="300" y="98" text-anchor="middle"
+font-size="16" font-weight="bold"
+letter-spacing="2" fill="#b13b32">
+BIRGUNJ METROPOLITAN CITY
+</text>
+
+<!-- Main scene -->
+<circle cx="300" cy="290" r="180"
+fill="url(#sky)" stroke="#d5a52c" stroke-width="3"/>
+
+<!-- Sun -->
+<circle cx="300" cy="155" r="34"
+fill="#f4bb35"/>
+
+<!-- Mountains -->
+<path d="M120 280 L215 180 L280 270
+L345 190 L470 285 Z"
+fill="#78a88d"/>
+<path d="M170 230 L215 180 L250 235
+L215 218 Z"
+fill="white"/>
+<path d="M305 235 L345 190 L390 240
+L345 220 Z"
+fill="white"/>
+
+<!-- Temple -->
+<path d="M110 320 L165 265 L220 320 Z"
+fill="#a8492d" stroke="#71351e" stroke-width="3"/>
+<rect x="125" y="320" width="80" height="75"
+fill="#f0c58d" stroke="#71351e" stroke-width="3"/>
+<path d="M148 395 V345 Q165 325 182 345 V395"
+fill="#71351e"/>
+<path d="M165 265 V245 M155 255 H175"
+stroke="#a8492d" stroke-width="5"/>
+
+<!-- Ghantaghar -->
+<path d="M250 225 L300 175 L350 225 Z"
+fill="#b74332" stroke="#71351e" stroke-width="3"/>
+<rect x="260" y="225" width="80" height="190"
+fill="#f8e5c6" stroke="#71351e" stroke-width="4"/>
+<circle cx="300" cy="265" r="25"
+fill="white" stroke="#12365b" stroke-width="4"/>
+<path d="M300 265 L300 247 M300 265 L314 270"
+stroke="#12365b" stroke-width="4"
+stroke-linecap="round"/>
+<rect x="282" y="310" width="36" height="70"
+rx="17" fill="#9b4c32"/>
+<path d="M300 175 V145"
+stroke="#12365b" stroke-width="4"/>
+<path d="M300 145 L340 160 L300 175 Z"
+fill="#dc143c"/>
+
+<!-- Industry -->
+<path d="M390 330 V280 H420 V310
+L445 290 V310 L470 290 V390 H390 Z"
+fill="#d6a044" stroke="#12365b" stroke-width="3"/>
+<rect x="405" y="345" width="17" height="25"
+fill="#12365b"/>
+<rect x="435" y="345" width="17" height="25"
+fill="#12365b"/>
+
+<!-- Bridge and river -->
+<path d="M105 420 Q300 385 495 420"
+fill="none" stroke="#168ac0" stroke-width="13"/>
+<path d="M120 415 L480 415"
+stroke="#12365b" stroke-width="7"/>
+<path d="M150 415 V440 M220 415 V432
+M300 415 V430 M380 415 V432 M450 415 V440"
+stroke="#12365b" stroke-width="5"/>
+
+<!-- Agriculture -->
+<g stroke="#26844a" stroke-width="5"
+fill="none" stroke-linecap="round">
+<path d="M105 455 Q120 430 135 455
+M135 455 Q150 425 165 455
+M435 455 Q450 425 465 455
+M465 455 Q480 430 495 455"/>
+<path d="M130 455 V420 M155 455 V415
+M450 455 V415 M475 455 V420"/>
+</g>
+
+<!-- Main banner -->
+<path d="M55 475 Q300 510 545 475
+L530 555 Q300 600 70 555 Z"
+fill="#12365b" stroke="#d5a52c" stroke-width="4"/>
+
+<text x="300" y="520"
+text-anchor="middle"
+font-size="24" font-weight="bold"
+fill="white">समृद्ध वीरगंज, सुखी नागरिक</text>
+
+<text x="300" y="550"
+text-anchor="middle"
+font-size="18" font-weight="bold"
+fill="#ffdc73">BIRGUNJ</text>
+
+<!-- Bottom decoration -->
+<path d="M190 585 Q300 615 410 585"
+fill="none" stroke="#d5a52c" stroke-width="4"/>
+
+</svg>
+
+<br>
+<button onclick="downloadSVG()">Download SVG Logo</button>
+
+<script>
+function downloadSVG(){
+const svg=document.getElementById("logo");
+const data=new XMLSerializer().serializeToString(svg);
+const blob=new Blob([data],{type:"image/svg+xml"});
+const url=URL.createObjectURL(blob);
+const a=document.createElement("a");
+a.href=url;
+a.download="Birgunj-Metropolitan-Logo.svg";
+a.click();
+URL.revokeObjectURL(url);
+}
+</script>
+
+</body>
+</html>
